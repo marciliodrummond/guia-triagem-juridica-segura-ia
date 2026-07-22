@@ -1,0 +1,3 @@
+# Triagem Jurídica Segura com IA
+
+Guia educacional sobre coleta inicial, escalonamento, limites da automação e revisão humana na triagem jurídica.
